@@ -1,0 +1,13 @@
+{
+  "appid": "wx9c3848614efcac13",
+  "projectname": "totast-mini",
+  "description": "Totast 每日事项提醒微信小程序",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "dist/",
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true
+  }
+}

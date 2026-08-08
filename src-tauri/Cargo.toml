@@ -1,0 +1,17 @@
+[package]
+name = "totast"
+version = "0.1.0"
+description = "每日事项提醒"
+authors = ["Totast"]
+edition = "2021"
+
+[lib]
+name = "totast_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-notification = "2"
